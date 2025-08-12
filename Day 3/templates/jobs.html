@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<h2>Jobs</h2>
+{% for job in jobs %}
+<p>{{ job.title }} at {{ job.company }} {% if job.remote %}(Remote){% endif %}</p>
+{% endfor %}
+{% endblock %}

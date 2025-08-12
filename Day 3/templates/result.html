@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+<h2>{{ student_name }}'s Results</h2>
+{% for subject in subjects %}<p>{{ subject.name }}: {{ subject.marks }}</p>{% endfor %}
+{% if grade == 'A' %}<p style='color:green'>Grade A</p>{% endif %}
+{% endblock %}

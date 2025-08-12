@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<h2>Movies</h2>
+{% for movie in movies %}
+<p>{{ movie.title }} {% if movie.new %}(New Release){% endif %}</p>
+{% endfor %}
+{% endblock %}

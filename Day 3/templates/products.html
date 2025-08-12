@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<h2>Products</h2>
+{% for product in products %}
+<p>{{ product.name }} - ${{ product.price }} {% if product.in_stock %}<button>Buy Now</button>{% endif %}</p>
+{% endfor %}
+{% endblock %}

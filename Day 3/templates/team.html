@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<h2>Team</h2>
+{% for member in team %}
+<p>{{ member.name }} - {{ member.role }} {% if member.role == 'Team Lead' %}(Lead){% endif %}</p>
+{% endfor %}
+{% endblock %}

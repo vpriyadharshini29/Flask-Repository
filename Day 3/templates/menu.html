@@ -1,0 +1,7 @@
+{% extends 'base.html' %}{% block content %}
+<h2>Menu</h2>
+{% for category, dishes in menu.items() %}
+<h3>{{ category }}</h3>
+{% for dish in dishes %}<p>{{ dish.name }} {% if not dish.available %}(Out of Stock){% endif %}</p>{% endfor %}
+{% endfor %}
+{% endblock %}

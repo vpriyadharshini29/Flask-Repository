@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block content %}
+<h2>Books</h2>
+{% if books %}
+{% for book in books %}<p>{{ book.name }} by {{ book.author }}</p>{% endfor %}
+{% else %}No books available{% endif %}
+{% endblock %}
